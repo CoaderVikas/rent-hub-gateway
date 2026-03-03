@@ -1,0 +1,10 @@
+#server port configuration
+server:
+  port: 9096
+
+#application name configuration
+spring:
+  application:
+    name: RENT-HUB-GAATEWAY
+  profiles:
+    active: local
